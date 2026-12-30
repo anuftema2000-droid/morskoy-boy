@@ -2,4 +2,4 @@
 
 Игра для Android на русском: по Bluetooth, по Wi-Fi и против телефона.
 
-Скачать: [MorskoyBoy-16.apk](https://github.com/anuftema2000-droid/morskoy-boy/raw/main/MorskoyBoy-16.apk)
+Скачать: [MorskoyBoy-17.apk](https://github.com/anuftema2000-droid/morskoy-boy/raw/main/MorskoyBoy-17.apk)
